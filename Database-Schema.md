@@ -45,7 +45,7 @@
 | `updated_at`      | datetime  | not null                       |       
 
 
-+ `child_id` references `Children'
++ `child_id` references `Children`
 +  Sequelize belongsTo `Children` association
   
   <br>
